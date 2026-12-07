@@ -1,0 +1,33 @@
+GET http://localhost:3000/books
+
+####
+
+GET http://localhost:3000/books/1
+
+###
+GET http://localhost:3000/books/99
+
+###
+
+POST http://localhost:3000/books
+Content-Type: application/json
+
+{
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "publishedYear": 1925
+}
+
+###
+
+POST http://localhost:3000/books
+Content-Type: application/json
+
+{
+    "title": "My new book",
+    "author": "Elise"
+    
+}
+
+####
+DELETE http://localhost:3000/books/2
